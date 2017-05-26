@@ -1,7 +1,7 @@
 Nella seguente _`Wait`_ si possono trovare i concetti relativi al necessario per svolgere l'esercizio 3 riguardo il problema dei _filosofi a cena_ e la loro implementazione nel codice che si può trovare all'indirizzo:                                                     
  https://github.com/Prof-Matteo-Palitto-JCMaxwell/MultiThreading/blob/master/FilosofiACena.java
 ## WAIT
-Il metodo **_`Wait`_** ha 3 variabili:
+Il metodo **_`Wait`_** ha 3 varianti:
 1. La prima variante fa aspettare il thread per un tempo indefinito fino a che non viene chiamato il metodo _`Notify`_ oppure _`NotifyALL`_ per permettere al thread di sveglarsi.
 2. Le altre due varianti mettono il thread in uno stato di _`Wait`_ per un tempo definito prima di essere svegliato.
 
