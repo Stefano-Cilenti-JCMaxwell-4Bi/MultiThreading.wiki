@@ -1,4 +1,4 @@
-Nella seguente _`Wait`_ si possono trovare i concetti relativi al necessario per svolgere l'esercizio 3 riguardo il problema dei _filosofi a cena_ e la loro implementazione nel codice che si può trovare all'indirizzo:                                                     
+Nella seguente _Wiki_ si possono trovare i concetti relativi al necessario per svolgere l'esercizio 3 riguardo il problema dei _filosofi a cena_ e la loro implementazione nel codice che si può trovare all'indirizzo:                                                     
  https://github.com/Prof-Matteo-Palitto-JCMaxwell/MultiThreading/blob/master/FilosofiACena.java
 ## WAIT
 Il metodo **_`Wait`_** ha 3 varianti:
