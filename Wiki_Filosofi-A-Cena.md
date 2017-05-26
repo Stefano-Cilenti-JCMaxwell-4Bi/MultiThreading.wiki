@@ -1,6 +1,16 @@
-Nella seguente wiki si possono trovare i concetti relativi al necessario per svolgere l'esercizio 3 riguardo il problema dei 
+Nella seguente _`Wait`_ si possono trovare i concetti relativi al necessario per svolgere l'esercizio 3 riguardo il problema dei 
 _filosofi a cena_.
 ## WAIT
+Il metodo **_`Wait`_** ha 3 variabili:
+1. La prima variante fa aspettare il thread per un tempo indefinito fino a che non viene chiamato il metodo _`Notify`_ oppure _`NotifyALL`_ per permettere al thread di sveglarsi.
+2. Le altre due varianti mettono il thread in uno stato di _`Wait`_ per un tempo definito prima di essere svegliato.
+
 ## NOTIFY
+Il metodo **_`Notify`_** sveglia solo un thread in stato di _`Wait`_ e ne inizia l'esecuzione.
+Se sono presenti più Thread in stato di _`Wait`_, questo metodo ne sveglierà solo uno. La scelta del thread da svegliare differisce da OS ad OS, in quanto hanno diverse implementazioni della gestione dei Thread.
+
 ## NOTIFYALL
+Il medoto **_`NotifyALL`_** sveglia tutti i thread in stato di _`Wait`_, in ogni caso la scelta di quale Thread viene avviato prima dipende sempre dalla gestione dell'OS.
+
 ## ENUM
+In java, **_`Enum`_** è un tipo di dato che contiene un set di costanti. Può essere usato ad esempio per i giorni della settimana, per le direzioni, per un elenco di materie etc. Le costanti degli _`Enum`_ sono inizializzate come _`static`_ e _`final`_ e sono disponibili dalla versione 1.5 del JDK (JavaSE Development Kit).
