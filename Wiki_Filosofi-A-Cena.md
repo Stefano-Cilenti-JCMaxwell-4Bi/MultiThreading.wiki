@@ -17,5 +17,5 @@ In java, **_`Enum`_** è un tipo di dato che contiene un set di costanti. Può e
 
 Nel codice i dati di tipo _`Enum`_ sono stati utilizzati per definire quello che i Filosofi possono fare:
  
-![Immagine del codice](http://imgur.com/3qXOSRR)
+![Immagine del codice](http://i.imgur.com/3qXOSRR.png)
                                                                   
